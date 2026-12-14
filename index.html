@@ -2,96 +2,179 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Your Ad Ready — a 15-second ad for your shop</title>
-<meta name="description" content="A 15-second vertical video ad for your shop, made from original images and voiceover, delivered in 24 hours. $20, free sample first.">
 <style>
-  :root{--bg:#0e1014;--card:#171a20;--ink:#f4f5f7;--dim:#b6bac2;--accent:#eb583c;--gold:#ffc45a}
-  *{box-sizing:border-box}
-  body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
-  .wrap{max-width:880px;margin:0 auto;padding:40px 22px 70px}
-  header{display:flex;align-items:center;gap:12px;margin-bottom:34px}
-  .mark{width:34px;height:34px;border-radius:9px;background:var(--accent)}
-  h1{font-size:clamp(30px,5vw,44px);line-height:1.12;margin:0 0 6px;letter-spacing:-.02em}
-  .ar{color:var(--dim);font-size:18px;margin:0 0 22px}
-  .lede{font-size:19px;color:var(--ink);margin:0 0 26px}
-  h2{font-size:22px;margin:44px 0 12px}
-  .price{display:flex;align-items:baseline;gap:14px;background:var(--accent);border-radius:18px;padding:20px 24px;margin:26px 0}
-  .price b{font-size:44px;line-height:1}
-  .price span{color:#fff2ee;font-size:16px}
-  .samples{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:14px}
-  @media(max-width:640px){.samples{grid-template-columns:1fr}}
-  .sample{background:var(--card);border-radius:16px;padding:12px}
-  .sample video{width:100%;border-radius:10px;display:block;background:#000}
-  .sample p{margin:10px 2px 2px;color:var(--dim);font-size:14px}
-  ol.steps{padding-left:22px;margin:10px 0 0}
-  ol.steps li{margin:10px 0}
-  .note{background:var(--card);border-radius:14px;padding:16px 18px;color:var(--dim);font-size:15px}
-  .cta{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;padding:14px 22px;border-radius:999px;font-weight:600;margin-top:8px}
-  footer{margin-top:56px;color:#7d838d;font-size:14px;border-top:1px solid #23262d;padding-top:18px}
-  a{color:var(--gold)}
+:root{--bg:#0b0b0d;--card:#15151a;--line:#26262e;--txt:#f2f2f4;--dim:#a4a4ae;--accent:#ef5a3c;--gold:#ffd678}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:760px;margin:0 auto;padding:22px 20px 60px}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:34px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:.2px}
+.dot{width:26px;height:26px;border-radius:7px;background:var(--accent);display:inline-block}
+.toggle{background:var(--card);border:1px solid var(--line);color:var(--dim);border-radius:999px;padding:7px 14px;font-size:14px;cursor:pointer}
+.toggle:hover{color:var(--txt)}
+h1{font-size:30px;line-height:1.25;margin:0 0 14px;letter-spacing:-.4px}
+.lead{color:var(--dim);font-size:17px;margin:0 0 22px}
+.price{display:inline-flex;align-items:baseline;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin-bottom:8px}
+.price b{font-size:26px;color:var(--txt)}
+.price span{color:var(--dim);font-size:14px}
+h2{font-size:15px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim);margin:46px 0 16px;font-weight:600}
+.grid{display:grid;gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px}
+.card video{width:100%;border-radius:10px;display:block;background:#000;aspect-ratio:9/16;object-fit:cover}
+.card h3{margin:12px 0 4px;font-size:17px}
+.card p{margin:0;color:var(--dim);font-size:14.5px}
+ol.steps{list-style:none;counter-reset:s;padding:0;margin:0}
+ol.steps li{counter-increment:s;position:relative;padding:0 0 18px 44px;color:var(--txt)}
+ol.steps li:before{content:counter(s);position:absolute;left:0;top:1px;width:28px;height:28px;border-radius:50%;background:var(--card);border:1px solid var(--line);display:grid;place-items:center;font-size:14px;color:var(--gold)}
+ol.steps li span{display:block;color:var(--dim);font-size:14px}
+.calc{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
+.calc label{display:block;color:var(--dim);font-size:14px;margin-bottom:8px}
+.calc input{width:100%;background:#0f0f13;border:1px solid var(--line);color:var(--txt);border-radius:10px;padding:12px 14px;font-size:18px}
+.out{margin-top:16px;font-size:22px;font-weight:700}
+.out small{display:block;font-weight:400;font-size:13.5px;color:var(--dim);margin-top:6px}
+.close{margin-top:44px;border-top:1px solid var(--line);padding-top:24px}
+.close a{color:var(--gold);text-decoration:none}
+.dont{color:var(--dim);font-size:14px;margin-top:14px}
+footer{margin-top:40px;border-top:1px solid var(--line);padding-top:18px;color:var(--dim);font-size:13px;line-height:1.7}
+[dir=rtl] ol.steps li{padding:0 44px 18px 0}
+[dir=rtl] ol.steps li:before{left:auto;right:0}
+[hidden]{display:none!important}
 </style>
 </head>
 <body>
 <div class="wrap">
-  <header>
-    <div class="mark"></div>
-    <strong>Your Ad Ready</strong>
-  </header>
+<header>
+  <div class="brand"><span class="dot"></span><span>Your Ad Ready</span></div>
+  <button class="toggle" id="langBtn" onclick="setLang()">العربية</button>
+</header>
 
-  <h1>A 15-second ad for your shop, ready in 24 hours.</h1>
-  <p class="ar">إعلانك جاهز · فيديو عمودي ١٥ ثانية لمحلك</p>
-  <p class="lede">Vertical video, built from original images with a voiceover and captions, ready to post on Instagram, TikTok, Facebook or YouTube Shorts. Your shop name, address and offer are inside the video.</p>
+<main id="en">
+  <h1>Your shop has no video to post, and making one takes weeks you do not have.</h1>
+  <p class="lead">We send you a 15-second vertical ad for your shop, ready to post, within 24 hours.</p>
+  <div class="price"><b>$20</b><span>for one ad &middot; $49 for three</span></div>
 
-  <div class="price"><b>$20</b><span>one ad · delivered within 24 hours · one free round of changes</span></div>
-
-  <h2>Two samples</h2>
-  <p class="note">Both samples are fictional shops we made ourselves. They are here so you can judge the format before any money is mentioned. Every image in them was generated for this purpose; no shop's logo or footage is used.</p>
-  <div class="samples">
-    <div class="sample">
-      <video controls preload="metadata" playsinline poster="card-bakery.jpg">
-        <source src="bakery.mp4" type="video/mp4">
-      </video>
-      <p>Bakery · 15 seconds · English voiceover</p>
+  <h2>Three kinds of ad we have made</h2>
+  <div class="grid">
+    <div class="card">
+      <video src="bakery.mp4" poster="card-bakery.jpg" controls playsinline preload="metadata"></video>
+      <h3>Bakery</h3>
+      <p>For the counter and the oven: what comes out fresh, and when.</p>
     </div>
-    <div class="sample">
-      <video controls preload="metadata" playsinline poster="card-barber.jpg">
-        <source src="barber.mp4" type="video/mp4">
-      </video>
-      <p>Barbershop · 15 seconds · English voiceover</p>
+    <div class="card">
+      <video src="barber.mp4" poster="card-barber.jpg" controls playsinline preload="metadata"></video>
+      <h3>Barbershop</h3>
+      <p>For walk-ins: the chair, the cut, and how to book.</p>
+    </div>
+    <div class="card">
+      <video src="coffee.mp4" poster="card-coffee.jpg" controls playsinline preload="metadata"></video>
+      <h3>Coffee roaster</h3>
+      <p>For beans and espresso: the roast, the bag, the cup.</p>
     </div>
   </div>
 
   <h2>How it works</h2>
   <ol class="steps">
-    <li>You write one message: your shop name, the city, and what the ad should say.</li>
-    <li>We send a free sample first. Nothing is paid before you have seen it.</li>
-    <li>You say yes: $20 for one 15-second ad, delivered within 24 hours.</li>
-    <li>One round of changes is included. We do not publish anything anywhere without your written permission.</li>
+    <li>You send one message: shop name, city, and what the ad should say.<span>Takes you about two minutes.</span></li>
+    <li>We send a free sample first. Nothing is paid before you have seen it.<span>Sample within 24 hours of your message.</span></li>
+    <li>You say yes, and the finished file arrives within 24 hours.<span>One round of changes is included. You post it yourself, on your accounts.</span></li>
   </ol>
 
-  <h2>What you get</h2>
-  <ul>
-    <li>One vertical video, 1080×1920, 15 seconds.</li>
-    <li>Original images, a voiceover, and burned-in captions.</li>
-    <li>Your shop name, address and offer inside the video.</li>
-    <li>The MP4 file, yours to post wherever you like.</li>
-  </ul>
+  <h2>What it costs</h2>
+  <div class="calc">
+    <label for="n">How many videos do you want?</label>
+    <input id="n" type="number" min="1" max="99" step="1" value="1" oninput="calc()">
+    <div class="out" id="out">You pay $20</div>
+  </div>
 
-  <h2>What we do not do</h2>
-  <ul>
-    <li>No fake reviews, no invented numbers, no claims about results.</li>
-    <li>No other shop's logo, photos or footage.</li>
-    <li>No publishing on your accounts. You post it yourself.</li>
-  </ul>
+  <div class="close">
+    <p>Reply to this email with your shop name and city, or write to <a href="mailto:bbs126533@gmail.com?subject=Sample%20ad%20for%20my%20shop&amp;body=Shop%20name%3A%0ACity%3A%0AWhat%20the%20ad%20should%20say%3A%0A">bbs126533@gmail.com</a>, and you get one sample back.</p>
+    <p class="dont">No fake reviews, no invented numbers, no other shop's logo or footage, and nothing published anywhere without your written permission.</p>
+  </div>
+</main>
 
-  <p style="margin-top:34px"><a class="cta" href="mailto:bbs126533@gmail.com?subject=Sample%20ad%20for%20my%20shop&body=Shop%20name%3A%0ACity%3A%0AWhat%20the%20ad%20should%20say%3A%0A">Ask for a free sample</a></p>
-  <p class="note" style="margin-top:14px">Write to bbs126533@gmail.com with your shop name, city and what the ad should say. One reply, one sample, no list and no follow-up unless you answer.</p>
+<main id="ar" dir="rtl" hidden>
+  <h1>محلك بلا فيديو تنشره، وتصويره ياخذ أسابيع ما عندك.</h1>
+  <p class="lead">نرسل لك إعلانًا عموديًا ١٥ ثانية لمحلك، جاهزًا للنشر، خلال ٢٤ ساعة.</p>
+  <div class="price"><b>٢٠ دولارًا</b><span>لإعلان واحد &middot; ٤٩ دولارًا لثلاثة</span></div>
 
-  <footer>
-    Salim · Your Ad Ready (إعلانك جاهز) · Yerevan, Armenia<br>
-    This page is the offer. Nothing on it is a guarantee of sales, views or results.
-  </footer>
+  <h2>ثلاثة أنواع من الإعلانات أنتجناها</h2>
+  <div class="grid">
+    <div class="card">
+      <video src="bakery.mp4" poster="card-bakery.jpg" controls playsinline preload="metadata"></video>
+      <h3>مخبز</h3>
+      <p>للكاونتر والفرن: ما يخرج طازجًا، ومتى.</p>
+    </div>
+    <div class="card">
+      <video src="barber.mp4" poster="card-barber.jpg" controls playsinline preload="metadata"></video>
+      <h3>صالون حلاقة</h3>
+      <p>للزيارات بدون موعد: الكرسي، القصة، وطريقة الحجز.</p>
+    </div>
+    <div class="card">
+      <video src="coffee.mp4" poster="card-coffee.jpg" controls playsinline preload="metadata"></video>
+      <h3>محمصة قهوة</h3>
+      <p>للبن والقهوة: التحميص، الكيس، والكوب.</p>
+    </div>
+  </div>
+
+  <h2>كيف يعمل</h2>
+  <ol class="steps">
+    <li>ترسل رسالة واحدة: اسم المحل، المدينة، وماذا يقول الإعلان.<span>ياخذ منك دقيقتين تقريبًا.</span></li>
+    <li>نرسل لك نموذجًا مجانيًا أولًا. لا يُدفع شيء قبل أن تراه.<span>النموذج خلال ٢٤ ساعة من رسالتك.</span></li>
+    <li>توافق، ويصل الملف النهائي خلال ٢٤ ساعة.<span>جولة تعديل واحدة مشمولة. تنشره بنفسك على حساباتك.</span></li>
+  </ol>
+
+  <h2>السعر</h2>
+  <div class="calc">
+    <label for="n2">كم فيديو تريد؟</label>
+    <input id="n2" type="number" min="1" max="99" step="1" value="1" oninput="calc()">
+    <div class="out" id="out2">تدفع ٢٠ دولارًا</div>
+  </div>
+
+  <div class="close">
+    <p>ردّ على هذه الرسالة باسم محلك ومدينتك، أو اكتب إلى <a href="mailto:bbs126533@gmail.com?subject=%D9%86%D9%85%D9%88%D8%B0%D8%AC%20%D8%A5%D8%B9%D9%84%D8%A7%D9%86%20%D9%84%D9%85%D8%AD%D9%84%D9%8A&amp;body=%D8%A7%D8%B3%D9%85%20%D8%A7%D9%84%D9%85%D8%AD%D9%84%3A%0A%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%3A%0A%D9%85%D8%A7%20%D9%8A%D9%82%D9%88%D9%84%20%D8%A7%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%86%3A%0A">bbs126533@gmail.com</a>، ويصلك نموذج واحد.</p>
+    <p class="dont">لا تقييمات ملفقة، لا أرقام مخترعة، لا شعار أو تصوير لمحل آخر، ولا يُنشر شيء في أي مكان دون موافقتك الكتابية.</p>
+  </div>
+</main>
+
+<footer>
+  Salim &middot; Your Ad Ready (إعلانك جاهز) &middot; Yerevan, Armenia<br>
+  This page is the offer. Nothing on it is a promise of sales, views or results.
+</footer>
 </div>
+
+<script>
+function price(n){
+  if(!isFinite(n)||n<1) return null;
+  n=Math.floor(n);
+  if(n===1) return 20;
+  if(n===2) return 40;
+  if(n===3) return 49;
+  return null;
+}
+function calc(){
+  var a=document.getElementById('n'), b=document.getElementById('n2');
+  var v=parseInt((document.getElementById('ar').hidden?a:b).value,10);
+  var outEn=document.getElementById('out'), outAr=document.getElementById('out2');
+  var p=price(v);
+  if(p===null){
+    outEn.innerHTML='More than three: $49 for three, and we quote the rest by reply.<small>Nothing is charged before you agree to a price.</small>';
+    outAr.innerHTML='أكثر من ثلاثة: ٤٩ دولارًا لثلاثة، والباقي نرسل لك سعره بالردّ.<small>لا يُحصّل شيء قبل موافقتك على السعر.</small>';
+  } else {
+    outEn.innerHTML='You pay $'+p+'<small>'+(v===1?'one 15-second ad':(v===2?'two ads, $20 each':'three ads, $49 for the set'))+', delivered within 24 hours.</small>';
+    outAr.innerHTML='تدفع '+(p===20?'٢٠':(p===40?'٤٠':'٤٩'))+' دولارًا<small>'+(v===1?'إعلان واحد ١٥ ثانية':(v===2?'إعلانان، ٢٠ دولارًا لكل واحد':'ثلاثة إعلانات، ٤٩ دولارًا للمجموعة'))+'، تُسلَّم خلال ٢٤ ساعة.</small>';
+  }
+}
+function setLang(){
+  var ar=document.getElementById('ar'), en=document.getElementById('en'), b=document.getElementById('langBtn');
+  var showAr=ar.hidden;
+  ar.hidden=!showAr; en.hidden=showAr;
+  b.textContent=showAr?'English':'العربية';
+  document.documentElement.lang=showAr?'ar':'en';
+  calc();
+}
+calc();
+</script>
 </body>
 </html>
